@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Vandana Vinod
 
-## M.Sc. Mathematics (Financial Mathematics) | RPTU Kaiserslautern-Landau
+## M.Sc. Mathematics (Financial and Actuarial Mathematics) | RPTU Kaiserslautern-Landau
 
 ### 🎓 About Me
 - 📐 Master's student specializing in Financial Mathematics at RPTU Kaiserslautern-Landau
@@ -18,7 +18,7 @@
 - Developed teaching materials and tracked student progress
 
 ### 🎓 Education
-- **M.Sc. Mathematics International** (Financial Mathematics) — RPTU Kaiserslautern-Landau *(2024 – Present)*
+- **M.Sc. Mathematics International** (Financial and Actuarial Mathematics) — RPTU Kaiserslautern-Landau *(2024 – Present)*
 - **M.Sc. Mathematics** (85.72%) — Govt. College for Women, University of Kerala *(2021 – 2023)*
 - **B.Sc. Mathematics** (91.67%) — Mar Chrysostom College of Arts and Science, University of Kerala *(2018 – 2021)*
 
